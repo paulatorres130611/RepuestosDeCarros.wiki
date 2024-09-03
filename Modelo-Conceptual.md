@@ -1,0 +1,1 @@
+![Modelo Conceptual](https://lucid.app/lucidchart/9ef62737-35fc-4fbb-85b7-393f6083e4cc/edit?from_internal=true)
