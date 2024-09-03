@@ -5,7 +5,7 @@ La aplicación permite al vendedor registrar la entrada y salida de productos, g
 
 De la siguiente manera:
 
-Iniciar Sesión
+Iniciar Sesión:
 Los usuarios deben iniciar sesión con un nombre de usuario y una contraseña válidos.
 
 Gestión de inventario
