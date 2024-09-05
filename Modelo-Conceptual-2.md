@@ -1,1 +1,2 @@
-![](https://lucid.app/lucidchart/6f06ed60-9e78-463e-ba0e-9c84faa4da76/edit?invitationId=inv_6c48be54-b0d8-49fe-96c2-dab6e36a9228&page=0_0)
+
+![Modelo Conceptual](https://github.com/user-attachments/assets/70f5548c-ff95-4b43-82ac-223b97fc4f9e)
