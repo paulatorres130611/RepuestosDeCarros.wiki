@@ -9,4 +9,5 @@
 |RQ-07| Gestión de Ventas Registrar ventas de productos a clientes, detallando la fecha, productos, cantidades, precio y actualización automática de estos mismos |Desarrollador|Giovanny Briceño|
 |RQ-08| Gestión de Clientes Registrar los datos de los clientes, permitiendo su registro, edición y eliminación |Desarrollador|Giovanny Briceño|
 |RQ-09| Autocompletar información de los clientes ya registrados cuando se hace una compra nueva |Desarrollador|Giovanny Briceño|
+|RQ-10| Permitir la búsqueda y filtrado de productos, ventas y compras por diferentes criterios |Desarrollador|Giovanny Briceño|
 
