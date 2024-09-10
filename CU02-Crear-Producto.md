@@ -1,15 +1,15 @@
-### Almacenar un destino de viaje
-## Identificación
+## Descripción
+
 
 | Campo| Información|
 | -----| ---- |
-| Autor | @usuario - fecha en formato dd/MM/yyyy |
-| Nombre | < < Nombre corto con verbo en infinitivo > > |
-| Descripción | < < Detalle > > |
-| Datos salida| < < Listado o N/A > >  |
-| Actor | < < rol que ejecuta > >|
-| Requerimiento  base  | < < Código de requerimiento asociado > >|
-| Precondiciones  | < < Listado o N/A > > |
+| Autor | @ptorres |
+| Nombre |Crear Producto|
+| Descripción |Permitir la creación, edición y eliminación de productos en el inventario como nombre, marca, línea, modelo, año, cilindro, referencia, ubicación, descripción, stock y precio de venta.|
+| Datos salida| se ha agregado un producto|
+| Actor | Administrador |
+| Requerimiento  base  | RQ-02|
+| Precondiciones  | |
 | Postcondiciones | < < Listado o N/A > >  |
 | Mockup| < < Imagen de referencia > > |
 
