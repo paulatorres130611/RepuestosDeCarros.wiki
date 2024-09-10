@@ -19,4 +19,5 @@
 |Actor|Sistema|
 |----|----------------------------|
 |1.El funcionario ingresa credenciales||
-||2. El sistema proporciona mensaje de exitoso o rechazo|
+|2.El funcionario da clic en ingresar||
+||3. El sistema proporciona mensaje de exitoso o rechazo|
