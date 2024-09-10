@@ -1,6 +1,6 @@
 |Código|Nombre|Prioridad|
 |---|----|---|
-|[CU01]|Iniciar Sesión| Media |
+|[CU01](CU01-Inicar-Sesion)|Iniciar Sesión| Media |
 |[CU02]|Crear Producto|
 |[CU03]|Editar Productos||
 |[CU04]|Eliminar Productos||
