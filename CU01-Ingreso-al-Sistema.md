@@ -18,10 +18,5 @@
 
 |Actor|Sistema|
 |----|----------------------------|
-|1.El cliente solicita un crédito||
-||2. El sistema proporciona un formulario para la solicitud|
-|3. El cliente diligencia el formulario con los datos solicitados||
-||4. Sistema aprueba formulario.|
-||5. Sistema simula el valor de las cuotas (CU02)|
-||6.El sistema muestra las cuotas simuladas al cliente|
-|7. El cliente continua el proceso mandando la solicitud para su aprobación||
+|1.El funcionario ingresa credenciales||
+||2. El sistema proporciona mensaje de exitoso o rechazo|
