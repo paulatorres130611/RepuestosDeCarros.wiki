@@ -6,7 +6,7 @@
 | Autor | @ptorres |
 | Nombre |Crear Producto|
 | Descripción |Permitir la creación, edición y eliminación de productos en el inventario como nombre, marca, línea, modelo, año, cilindro, referencia, ubicación, descripción, stock y precio de venta.|
-| Datos salida| se ha agregado un producto|
+| Datos salida| mensaje (se ha agregado un producto)|
 | Actor | Administrador |
 | Requerimiento  base  | RQ-02|
 | Precondiciones  | |
