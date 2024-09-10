@@ -20,4 +20,4 @@
 |----|----------------------------|
 |1.El funcionario ingresa credenciales||
 |2.El funcionario da clic en ingresar|3. El sistema proporciona mensaje de exitoso o rechazo|
-||4. Ingresa al Invewntario|
+||4. Ingresa al Inventario|
