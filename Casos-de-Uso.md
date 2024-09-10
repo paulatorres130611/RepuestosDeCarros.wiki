@@ -1,3 +1,4 @@
 |Código|Nombre|Prioridad|
 |---|----|---|
-|[CU01]|Iniciar Sesión|Media|
+|[CU01]|Iniciar Sesión| Media |
+
