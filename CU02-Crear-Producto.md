@@ -13,7 +13,6 @@
 | Postcondiciones | el producto es creado y agregado al inventario |
 | Mockup|
 ![Captura de pantalla 2024-09-10 191751](https://github.com/user-attachments/assets/f104ac72-8d9d-466c-97a9-95d669b53ed3)
-![Captura de pantalla 2024-09-10 191751](https://github.com/user-attachments/assets/f104ac72-8d9d-466c-97a9-95d669b53ed3)
 |
 
 ## Flujo 
