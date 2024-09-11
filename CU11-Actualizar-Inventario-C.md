@@ -1,4 +1,4 @@
-# CU01 Ingreso al Sistema 
+# CU11 Actualizar Inventario Compra
 
 |Campo | Información|
 |--------|--------------------|
