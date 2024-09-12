@@ -5,7 +5,7 @@
 | -----| ---- |
 | Autor | @ptorres |
 | Nombre |Crear Producto|
-| Descripción | Permitir al usuario crear un nuevo producto en el inventario ingresando detalles como nombre, marca, línea, modelo, año, cilindraje, referencia, descripción, ubicación, stock y precio de venta.|
+| Descripción | Permitir al usuario crear un nuevo producto en el inventario ingresando detalles como nombre, marca, línea, modelo,cilindraje, referencia, descripción, ubicación, stock y precio de venta.|
 | Datos salida| mensaje (se ha registrado un producto)|
 | Actor | Administrador |
 | Requerimiento  base  | RQ-02|
