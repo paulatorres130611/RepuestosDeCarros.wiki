@@ -17,8 +17,11 @@
 
 | Actor | Sistema|
 | -----| ---- |
-| < < #. Acción realizada por el actor > > |  |
-| | < < Acción realizada por el sistema> >  |
+|1.seleccionar el producto que se va a editar |  |
+|2.dar clic en el botón **Editar Producto** |3.muestra los datos actuales del producto|
+|4.modificar los datos del producto||
+|5.dar clic en el botón **Editar Producto**|6.Actualiza la base de datos con los nuevos datos|
+||7.Confirmar con un mensaje **el producto ha sido actualizado**|
 
 
 ## Excepciones
