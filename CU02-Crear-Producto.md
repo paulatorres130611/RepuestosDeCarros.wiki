@@ -10,8 +10,8 @@
 | Actor | Administrador |
 | Requerimiento  base  | RQ-02|
 | Precondiciones  | Tiene que haber una conexión con una base de datos |
-| Postcondiciones | el producto es creado y agregado al inventario |
-| Mockup|![Captura de pantalla 2024-09-10 192508](https://github.com/user-attachments/assets/12cb5c00-4a36-4ee6-9186-f0e467d5776c)|
+| Postcondiciones | N/A |
+| Mockup|![Captura de pantalla 2024-09-12 131450](https://github.com/user-attachments/assets/8a5b3b9c-04f1-4d27-9a79-da7a6abc7405)|
 
 ## Flujo 
 
