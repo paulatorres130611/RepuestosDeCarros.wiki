@@ -19,7 +19,7 @@
 | Actor | Sistema|
 | -----| ---- |
 |1.Dar clic en un botón que se llame crear producto |2.aparece una interfaz grafica los datos del producto  |
-|3.agrega los datos de los productos |  |
+|3.ingresa los datos de los productos |  |
 |4.dar clic en el botón guardar | 5.se almacena en la  base de datos |
 ||6.aparacera un mensaje en pantalla **se ha registrado un producto**|
 
