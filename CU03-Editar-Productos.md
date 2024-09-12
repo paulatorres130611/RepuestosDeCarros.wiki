@@ -11,7 +11,7 @@
 | Requerimiento  base  | RQ-02 |
 | Precondiciones  |El producto tiene que existir en el inventario |
 | Postcondiciones |El producto muestra la información actualizada|
-| Mockup|![Captura de pantalla 2024-09-12 131220](https://github.com/user-attachments/assets/261f4209-b397-4b44-abda-ea0ac6c48541)|
+| Mockup|![Captura de pantalla 2024-09-12 161058](https://github.com/user-attachments/assets/3d6ad9ea-adb6-4032-8a46-315c8522e113)|
 
 ## Flujo 
 
