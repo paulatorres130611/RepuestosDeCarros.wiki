@@ -10,7 +10,7 @@
 | Requerimiento  base  | RQ-02 |
 | Precondiciones  |El producto no debe de estar vinculado a ventas o compras|
 | Postcondiciones |se guardan los cambios y el producto muestra la información actualizada|
-| Mockup| < < Imagen de referencia > > |
+| Mockup|![Captura de pantalla 2024-09-12 152938](https://github.com/user-attachments/assets/bd2dcafb-c0a7-4cc7-8614-bf9fb30c94a4)|
 
 ## Flujo 
 
