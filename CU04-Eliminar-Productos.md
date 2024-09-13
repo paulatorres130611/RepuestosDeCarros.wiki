@@ -5,7 +5,7 @@
 | Autor | @ptorres|
 | Nombre |Eliminar productos |
 | Descripción |Permitir al usuario eliminar un producto del inventario, siempre y cuando no este vinculado a una compra o venta.|
-|Datos de entrada| |
+|Datos de entrada| seleccionar del producto a eliminar |
 | Datos salida| mensaje (Producto eliminado)|
 | Actor | administrador |
 | Requerimiento  base  | RQ-02 |
@@ -17,13 +17,14 @@
 
 | Actor | Sistema|
 | -----| ---- |
-| < < #. Acción realizada por el actor > > |  |
-| | < < Acción realizada por el sistema> >  |
+|1.seleccionar el producto que voy a eliminar |  |
+|2.dar clic en el botón **Eliminar Producto** |3.Elimina el producto de la base de datos.|
+||4.Confirmar con un mensaje **El Producto se ha Eliminado**|
 
 
 ## Excepciones
 
 | Paso | Solución|
 | -----| ---- |
-| < < #. descripción del fallo > > |< < #. descripción de la solución > > |
+|1.Que el producto este vinculado a una compra o a una venta|2.Mostrar un mensaje **No se puede eliminar un producto que esta asociado a una compra o una venta.**|
 
