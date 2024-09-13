@@ -8,8 +8,8 @@
 |Datos entrada| Usuario y Contraseña |
 |Datos salida|Mensaje (Aprobación o negación)|
 |Actor|Cliente|
-|Requerimiento base|RQ01|
-|Precondiciones| El usuario y contraseña previamente creados |
+|Requerimiento base|RQ-01|
+|Precondiciones| El usuario y contraseña deben estar previamente creados |
 |Postcondiciones| NA|
 |Mockup| ![mockup](https://github.com/user-attachments/assets/3f20b956-b0ef-4c5f-a5a0-cf93f9cdef11) |
 
@@ -19,5 +19,11 @@
 |Actor|Sistema|
 |----|----------------------------|
 |1.El funcionario ingresa credenciales||
-|2.El funcionario da clic en ingresar||
-||3. El sistema proporciona mensaje de exitoso o rechazo|
+|2.El funcionario da clic en el botón Iniciar sesión|3. valida las credenciales|
+||4. El sistema proporciona mensaje de **exitoso** o **rechazo**|
+
+## Excepciones
+
+| Paso | Solución|
+| -----| ---- |
+|2.Error al iniciar sesión |Mostrar un mensaje de **usuario o contraseña incorrectos** , y solicitar nuevamente usuario y contraseña. |
