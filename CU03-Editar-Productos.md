@@ -5,7 +5,7 @@
 | Autor | @ptorres|
 | Nombre |Editar productos |
 | Descripción |Permitir al usuario modificar los datos de un producto ya existente en el inventario. |
-|Datos de entrada| |
+|Datos de entrada| Información del producto que voy a modificar |
 | Datos salida| mensaje (Producto editado)|
 | Actor | administrador |
 | Requerimiento  base  | RQ-02 |
