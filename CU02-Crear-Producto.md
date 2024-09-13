@@ -27,5 +27,5 @@
 
 | Paso | Solución|
 | -----| ---- |
-| < < #. descripción del fallo > > |< < #. descripción de la solución > > |
+|4.Error al guardar datos |Mostrar un mensaje de **Error al guardar datos** , y solicitar la corrección de los datos ingresados |
 
