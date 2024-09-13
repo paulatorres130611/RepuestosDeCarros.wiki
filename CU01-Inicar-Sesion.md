@@ -1,23 +1,28 @@
-# CU01 Ingreso al Sistema 
+### Almacenar un destino de viaje
+## Identificación
 
-|Campo|Información|
-|--------|--------------------|
-|Autor| Michael Sierra y Paula Torres - 09/09/2024|
-|Nombre|Ingreso al Sistema|
-|Descripción|El sistema permitirá el ingreso al usuario siempre y cuando ingrese las credenciales correctas (Usuario y Contraseña), previamente creadas por el DBA|
-|Datos entrada| Usuario y Contraseña |
-|Datos salida|Mensaje (Aprobación o negación)|
-|Actor|Cliente|
-|Requerimiento base|RQ01|
-|Precondiciones| El usuario y contraseña previamente creados |
-|Postcondiciones| NA|
-|Mockup| ![mockup](https://github.com/user-attachments/assets/3f20b956-b0ef-4c5f-a5a0-cf93f9cdef11) |
+| Campo| Información|
+| -----| ---- |
+| Autor | @usuario - fecha en formato dd/MM/yyyy |
+| Nombre | < < Nombre corto con verbo en infinitivo > > |
+| Descripción | < < Detalle > > |
+| Datos salida| < < Listado o N/A > >  |
+| Actor | < < rol que ejecuta > >|
+| Requerimiento  base  | < < Código de requerimiento asociado > >|
+| Precondiciones  | < < Listado o N/A > > |
+| Postcondiciones | < < Listado o N/A > >  |
+| Mockup| < < Imagen de referencia > > |
+
+## Flujo
+
+| Actor | Sistema|
+| -----| ---- |
+| < < #. Acción realizada por el actor > > |  |
+| | < < Acción realizada por el sistema> >  |
 
 
-# Flujo
+## Excepciones
 
-|Actor|Sistema|
-|----|----------------------------|
-|1.El funcionario ingresa credenciales||
-|2.El funcionario da clic en ingresar|3. El sistema proporciona mensaje de exitoso o rechazo|
-||4. Ingresa al Inventario|
+| Paso | Solución|
+| -----| ---- |
+| < < #. descripción del fallo > > |< < #. descripción de la solución > > |
