@@ -10,7 +10,7 @@
 | Datos salida| mensaje (se ha registrado un producto)|
 | Actor | Administrador |
 | Requerimiento  base  | RQ-02|
-| Precondiciones  | Tiene que haber una conexión con una base de datos |
+| Precondiciones  | Tiene que haber una conexión con una base de datos, para guardar los datos del producto |
 | Postcondiciones | N/A |
 | Mockup|![Captura de pantalla 2024-09-12 160902](https://github.com/user-attachments/assets/b9fac145-5a10-453b-97d9-e97d0bbb8721)|
 
