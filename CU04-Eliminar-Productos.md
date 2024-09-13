@@ -5,7 +5,7 @@
 | Autor | @ptorres|
 | Nombre |Eliminar productos |
 | Descripción |Permitir al usuario eliminar un producto del inventario, siempre y cuando no este vinculado a una compra o venta.|
-|Datos de entrada| seleccionar del producto a eliminar |
+|Datos de entrada| N/A |
 | Datos salida| mensaje (Producto eliminado)|
 | Actor | administrador |
 | Requerimiento  base  | RQ-02 |
