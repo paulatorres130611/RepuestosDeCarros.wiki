@@ -28,5 +28,5 @@
 
 | Paso | Solución|
 | -----| ---- |
-| < < #. descripción del fallo > > |< < #. descripción de la solución > > |
+| 4.  |< < #. descripción de la solución > > |
 
