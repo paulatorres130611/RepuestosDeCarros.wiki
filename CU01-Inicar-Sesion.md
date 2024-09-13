@@ -26,4 +26,4 @@
 
 | Paso | Solución|
 | -----| ---- |
-|2.Error al iniciar sesión | Mostrar un mensaje de **usuario o** **contraseña incorrectos** , y solicitar nuevamente usuario y contraseña. |
+|2.Error al iniciar sesión | Mostrar un mensaje de **usuario** **o** **contraseña** **incorrectos** , y solicitar nuevamente usuario y contraseña. |
