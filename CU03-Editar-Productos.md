@@ -28,5 +28,5 @@
 
 | Paso | Solución|
 | -----| ---- |
-| 4.  |< < #. descripción de la solución > > |
+| 5.Error al actualizar datos  |Mostrar mensaje **Error al actualizar, intente de nuevo mas tarde**|
 
