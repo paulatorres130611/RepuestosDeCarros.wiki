@@ -2,9 +2,9 @@
 |---|----|---|
 |[CU01](CU01-Inicar-Sesion)|Iniciar Sesión| Alta |
 |[CU02](CU02-Crear-Producto)|Crear Producto| Alta|
-|[CU03](CU03-Editar-Productos)|Editar Productos|Alta|
-|[CU04](CU04-Eliminar-Productos)|Eliminar Productos|Media|
-|[CU05](CU05-Actualizar-Stock)|Actualizar Stock de productos|Alta|
+|[CU03](CU03-Editar-Productos)|Editar Producto|Alta|
+|[CU04](CU04-Eliminar-Productos)|Eliminar Producto|Media|
+|[CU05](CU05-Actualizar-Stock)|Actualizar Stock de producto|Alta|
 |[CU06](CU06-Registrar-Proveedor)|Registrar Proveedor|Media|
 |[CU07](CU07-Editar-Proveedor)|Editar Proveedor|Media|
 |[CU08](CU08-Eliminar-Proveedor)|Eliminar Proveedor|Baja|
