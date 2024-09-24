@@ -18,4 +18,4 @@
 | Actor | Sistema|
 | -----| ---- |
 | 1.Ingresa el NUI |  |
-| 2.Click en el boton Consular | 3.Recupera la Informacion del proveedor |
+| 2.Click en el botón Consular | 3.Recupera la Información del proveedor |
