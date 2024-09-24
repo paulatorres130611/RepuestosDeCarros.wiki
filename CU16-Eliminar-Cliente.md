@@ -16,6 +16,7 @@
 
 | Actor | Sistema|
 | -----| ---- |
-|  |  |
-| |   |
+| 1.Busca los datos del cliente con su NUI |  |
+| 2.Se da click en el botón buscar  | 3. El sistema recupera los datos del Cliente |
+| 4.Se da click en el botón Eliminar| 5. Mensaje ('El Cliente a sido Eliminado con exito') |
 
