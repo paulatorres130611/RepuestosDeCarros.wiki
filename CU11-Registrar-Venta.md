@@ -9,7 +9,7 @@
 | Datos salida| Mensaje (Venta exitosa)|
 | Actor | Administrador |
 | Requerimiento  base  | RQ-11 |
-| Precondiciones  | EL producto debe encontrarse en la base de datosde nuestro sistema  |
+| Precondiciones  | EL producto debe encontrarse en la base de datos de nuestro sistema  |
 | Postcondiciones | Pendiente |
 | Mockup| < < Imagen de referencia > > |
 
