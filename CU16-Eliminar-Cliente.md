@@ -2,7 +2,7 @@
 
 | Campo| Información|
 | -----| ---- |
-| Autor | @ptorres|
+| Autor | Michael Sierra|
 | Nombre |Eliminar Cliente |
 | Descripción |Permitir la eliminación de un cliente del sistema, siempre y cuando no esté asociado a una compra.|
 | Datos salida| mensaje (Cliente eliminado)|
