@@ -16,4 +16,3 @@
 |[CU14](CU14-Eliminar-Cliente)|Eliminar Cliente|Baja|
 |[CU15](CU15-Autocompletar-Datos-CV)|Autocompletar Datos Cliente|Media|
 |[CU16](CU16-Buscar-Informacion)|Buscar Información|Alta|
-|[CU17](CU17-Filtrar-Informacion)|Filtrar Información|Alta|
