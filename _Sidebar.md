@@ -10,4 +10,6 @@
 ## **Diseño**
 - [Diagrama de Casos de Uso](Diagrama-de-Casos-de-Uso)
 - [Diagrama de Clases](Diagrama-de-Clases)
-- [Diagrama de Componentes](Diagrama-de-Componentes)
+
+## **Diseño**
+- [Plan de Pruebas](Plan-de-Pruebas)
