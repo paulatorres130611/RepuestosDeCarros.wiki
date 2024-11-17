@@ -11,7 +11,7 @@
 | Requerimiento  base  | RQ-04 |
 | Precondiciones  |Tiene que haber una conexión con una base de datos para guardar los datos del proveedor|
 | Postcondiciones |El proveedor aparece en la lista de proveedores registrados|
-| Mockup| < < Imagen de referencia > > |
+| Mockup| ![creacion de proveedor](https://github.com/user-attachments/assets/1f32aaef-85bd-4287-8243-6073d396ab13) |
 
 ## Flujo 
 
