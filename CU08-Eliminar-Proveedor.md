@@ -10,7 +10,7 @@
 | Requerimiento  base  | RQ-04 |
 | Precondiciones  |El proveedor no debe tener compras registradas.|
 | Postcondiciones |El proveedor ya no aparece en el sistema.|
-| Mockup| < < Imagen de referencia > > |
+| Mockup| ![eliminarproveedor](https://github.com/user-attachments/assets/7b52d4f3-ea0d-41a3-8b94-ed9e60c9316f)|
 
 ## Flujo 
 
