@@ -4,14 +4,14 @@
 | -----| ---- |
 | Autor | @ptorres|
 | Nombre | Editar Proveedor |
-| Descripción |Permitir la modificación de los datos de un proveedor únicamente (nombre, dirección, teléfono y correo.) que se encuentren ya registrado.|
+| Descripción |Permitir la modificación de los datos de un proveedor únicamente (rut, nombre, dirección, teléfono y correo.) que se encuentren ya registrado.|
 |Datos entrada| únicamente los datos que se pueden modificar |
 | Datos salida| mensaje (Proveedor actualizado)|
 | Actor | administrador |
 | Requerimiento  base  | RQ-04 |
 | Precondiciones  |El proveedor debe estar registrado en el sistema |
 | Postcondiciones |Los datos de proveedor se muestran actualizados |
-| Mockup| < < Imagen de referencia > > |
+| Mockup| ![Editarproveedor](https://github.com/user-attachments/assets/699ce882-27a5-4735-9311-09b8154d7638)|
 
 ## Flujo 
 
