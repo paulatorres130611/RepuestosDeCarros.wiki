@@ -11,7 +11,7 @@
 | Requerimiento  base  | RQ-09 |
 | Precondiciones  |El Cliente debe estar registrado en el sistema |
 | Postcondiciones |Los datos del cliente se muestran actualizados |
-| Mockup| < < Imagen de referencia > > |
+| Mockup| ![editarcliente](https://github.com/user-attachments/assets/eb98ef1a-e1f8-455b-a1ef-8ffd26af9bb0) |
 
 ## Flujo 
 
