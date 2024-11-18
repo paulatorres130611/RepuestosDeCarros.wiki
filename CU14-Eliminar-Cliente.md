@@ -10,7 +10,7 @@
 | Requerimiento  base  | RQ-09 |
 | Precondiciones  |El Cliente no debe tener compras registradas.|
 | Postcondiciones |El Cliente ya no aparece en el sistema.|
-| Mockup| < < Imagen de referencia > > |
+| Mockup| ![eliminarcliente](https://github.com/user-attachments/assets/c96bd614-6187-48ef-b801-13b960e2e115) |
 
 ## Flujo 
 
