@@ -11,8 +11,7 @@
 | Requerimiento  base  | RQ-08 |
 | Precondiciones  |Tiene que haber una conexión con una base de datos para guardar los datos del Cliente|
 | Postcondiciones |El cliente aparece en la lista de proveedores registrados|
-| Mockup| 
-![ceacoin cliente](https://github.com/user-attachments/assets/1ab54c88-c13f-4c71-9730-db9180d459a1) |
+| Mockup| ![ceacoin cliente](https://github.com/user-attachments/assets/1ab54c88-c13f-4c71-9730-db9180d459a1) |
 
 ## Flujo 
 
