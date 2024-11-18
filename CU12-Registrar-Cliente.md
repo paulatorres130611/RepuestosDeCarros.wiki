@@ -11,7 +11,7 @@
 | Requerimiento  base  | RQ-08 |
 | Precondiciones  |Tiene que haber una conexión con una base de datos para guardar los datos del Cliente|
 | Postcondiciones |El cliente aparece en la lista de proveedores registrados|
-| Mockup| < < Imagen de referencia > > |
+| Mockup| ![image](https://github.com/user-attachments/assets/75ec0977-d2eb-4a5c-9973-7d56d62d47dd) |
 
 ## Flujo 
 
